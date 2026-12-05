@@ -1,0 +1,11 @@
+// Cloudflare Workers config: serves the Eleventy build as static files.
+// Cloudflare runs `npm run build`, then `npx wrangler deploy`, which uploads _site/.
+// _redirects (from public/) is applied automatically.
+{
+	"name": "documentyour-life",
+	"compatibility_date": "2026-12-01",
+	"assets": {
+		"directory": "./_site",
+		"not_found_handling": "404-page"
+	}
+}
